@@ -1,0 +1,53 @@
+hadees.json
+[
+  {
+    "arabic": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ",
+    "english": "Actions are judged by intentions.",
+    "reference": "Sahih al-Bukhari 1"
+  },
+  {
+    "arabic": "الدين النصيحة",
+    "english": "The religion is sincere advice.",
+    "reference": "Sahih Muslim 55"
+  },
+  {
+    "arabic": "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",
+    "english": "Whoever takes a path seeking knowledge, Allah will make a path to Paradise easy for them.",
+    "reference": "Sahih Muslim 2699"
+  },
+  {
+    "arabic": "مَنْ لَا يَرْحَمْ لَا يُرْحَمْ",
+    "english": "Whoever does not show mercy will not be shown mercy.",
+    "reference": "Sahih al-Bukhari 6013"
+  },
+  {
+    "arabic": "الطُّهُورُ شَطْرُ الْإِيمَانِ",
+    "english": "Purity is half of faith.",
+    "reference": "Sahih Muslim 223"
+  },
+  {
+    "arabic": "مَنْ صَمَتَ نَجَا",
+    "english": "Whoever remains silent is safe.",
+    "reference": "Jami` at-Tirmidhi 2501"
+  },
+  {
+    "arabic": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+    "english": "None of you truly believes until he loves for his brother what he loves for himself.",
+    "reference": "Sahih al-Bukhari 13"
+  },
+  {
+    "arabic": "المسلم أخو المسلم",
+    "english": "A Muslim is the brother of another Muslim.",
+    "reference": "Sahih al-Bukhari 2442"
+  },
+  {
+    "arabic": "الْمُؤْمِنُ مِرْآةُ الْمُؤْمِنِ",
+    "english": "The believer is the mirror of the believer.",
+    "reference": "Abu Dawood 4918"
+  },
+  {
+    "arabic": "الحياء لا يأتي إلا بخير",
+    "english": "Modesty brings nothing but goodness.",
+    "reference": "Sahih al-Bukhari 6117"
+  }
+]
